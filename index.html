@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blühende Akademie</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Acme&family=Kanit&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="shortcut icon"
+      href="./assets/sunflower.png"
+      type="image/x-icon"
+    />
+    <meta name="theme-color" content="#896C6C" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <h1 class="title" id="titel">Blühende Akademie</h1>
+      <select id="sprache">
+        <option value="de">🇩🇪</option>
+        <option value="tr">🇹🇷</option>
+      </select>
+    </header>
+
+    <main>
+      <p class="bismillah">بسم الله الرحمن الرحيم</p>
+
+      <section class="image-row">
+        <p id="erstefrage">Gib es ein Leben nach dem Tod? Ein Beispiel?</p>
+        <div>
+          <dialog id="bild1dialog">
+            <p id="bild1erklaerung">
+              Her bahara, bir vagon gibi, hazine-i gaybdan yüz bin nevi et'ime
+              ve levazımat, kemâl-i intizamla yüklenip zîhayata gönderiliyor.
+            </p>
+            <button onclick="document.getElementById('bild1dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/spring-fruits.jpg"
+            alt="Bild 1"
+            onclick="document.getElementById('bild1dialog').showModal()"
+          />
+
+          <dialog id="bild2dialog">
+            <p id="bild2erklaerung">
+              umum zemin yüzünde ve içinde ve havasında ve denizinde bütün
+              zîhayatın ve bilhassa zîruhun ve bilhassa âciz ve zaiflerin ve
+              bilhassa yavruların, hem maddî ve midevî, hem mânevî bütün
+              rızıklarını, şefkatkârâne, kuru ve basit bir topraktan ve câmid ve
+              kemik gibi kuru odun parçalarından yapılan ve bilhassa en lâtifi
+              kan ve fışkı ortasından gelen ve bir dirhem kemik gibi birtek
+              çekirdekten yapılan binlerle okka taamların, vakti vaktine,
+              mukannen bir surette, hiçbirini unutmayarak ve şaşırmayarak,
+              gözümüz önünde, bir dest-i gaybî tarafından verilmesi hakikatidir.
+            </p>
+            <button onclick="document.getElementById('bild2dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/autumn.webp"
+            alt="Bild 2"
+            onclick="document.getElementById('bild2dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <section class="image-row">
+        <p id="zweitefrage">Kann ein Wal in einem See leben? Warum?</p>
+        <div>
+          <dialog id="bild3dialog">
+            <p id="bild3erklaerung">
+              Bir havuzda balina görsen dersin ki bu buraya başka büyük bir
+              denizden gelmiştir.
+            </p>
+            <button onclick="document.getElementById('bild3dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/whale.webp"
+            alt="Bild 3"
+            onclick="document.getElementById('bild3dialog').showModal()"
+          />
+
+          <dialog id="bild4dialog">
+            <p id="bild4erklaerung">
+              Çünkü balina, havuz için çok fazladır. Insanin manevi yönü de bu
+              dünya için çok fazladır. Demek ki o da başka yerden gelmiş.
+            </p>
+            <button onclick="document.getElementById('bild4dialog').close()">
+              Close
+            </button>
+          </dialog>
+          <img
+            src="assets/see.jpg"
+            alt="Bild 4"
+            onclick="document.getElementById('bild4dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <section class="image-row">
+        <p id="drittefrage">
+          Trauben sind süss, und zwar die Branche wirkt sehr getrocknet, oder?
+        </p>
+        <div>
+          <dialog id="bild5dialog">
+            <p id="bild5erklaerung">
+              Kur'an nazar-ı dikkati hurma ve üzüme celbedip der ki: "Aklı
+              bulunanlara, bu iki meyvede tevhid için büyük bir âyet, bir delil
+              ve bir hüccet vardır." Evet, bu iki meyve, hem gıda ve kut, hem
+              fâkihe ve yemiş, hem çok lezzetli taamların menşeleri olmakla
+              beraber, susuz bir kumda ve kuru bir toprakta duran bu ağaçlar, o
+              derece bir mu'cize-i kudret ve bir harika-i hikmettir ve öyle bir
+              helvalı şeker fabrikası ve ballı bir şurup makinesi ve o kadar
+              hassas bir mizan ve mükemmel bir intizam ve hikmetli ve dikkatli
+              bir san'attırlar ki, zerre kadar aklı bulunan bir adam, "Bunları
+              böyle yapan, elbette bu kâinatı yaratan Zât olabilir" demeye
+              mecburdur. Çünkü, meselâ bu gözümüz önünde bir parmak kadar
+              asmanın üzüm çubuğunda yirmi salkım var. Ve her salkımda, şekerli
+              şurup tulumbacıklarından yüzer tane var. Ve her tanenin yüzüne
+              incecik ve güzel ve lâtif ve renkli bir mahfazayı giydirmek; ve
+              nazik ve yumuşak kalbinde, kuvve-i hafızası ve programı ve
+              tarihçe-i hayatı hükmünde olan sert kabuklu, ceviz içli
+              çekirdekleri koymak; ve karnında cennet helvası gibi bir tatlıyı
+              ve âb-ı kevser gibi bir balı yapmak; ve bütün zemin yüzünde,
+              hadsiz emsalinde aynı dikkat, aynı hikmet, aynı harika-i san'atı,
+              aynı zamanda, aynı tarzda yaratmak, elbette bedahetle gösterir ki,
+              bu işi yapan bütün kâinatın Hâlıkıdır. Ve nihayetsiz bir kudreti
+              ve hadsiz bir hikmeti iktiza eden şu fiil, ancak Onun fiilidir.
+            </p>
+            <button onclick="document.getElementById('bild5dialog').close()">
+              Close
+            </button>
+          </dialog>
+
+          <img
+            src="assets/trauben.webp"
+            alt="Bild 5"
+            onclick="document.getElementById('bild5dialog').showModal()"
+          />
+
+          <dialog id="bild6dialog">
+            <p id="bild6erklaerung">
+              Sözlerdeki hakaik-i âliyeyi ve o cevâhir-i gàliyeyi kendim gibi bir müflise ve onların binde birini kendinde gösteremeyen şahsıma mal etmek, hakikate karşı büyük bir haksızlık olduğu için, risaleler kendi malım değil, Kur'ân'ın malı olarak, Kur'ân'ın reşehât-ı meziyâtına mazhar olduklarını izhar etmeye mecburum. Evet, lezzetli üzüm salkımlarının hâsiyetleri, kuru çubuğunda
+              aranılmaz. İşte ben de öyle bir kuru çubuk hükmündeyim.
+            </p>
+            <button onclick="document.getElementById('bild6dialog').close()">
+              Close
+            </button>
+          </dialog>
+
+          <img
+            src="assets/trauben-branche.jpg"
+            alt="Bild 6"
+            onclick="document.getElementById('bild6dialog').showModal()"
+          />
+        </div>
+      </section>
+
+      <!-- YouTube Video Bildschirmbreit -->
+      <section class="video-section">
+        <img
+          src="assets/angry birds_green bird_angry birds_green bird.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+
+        <iframe
+          src="https://www.youtube.com/embed/oGeCj61Y1SU?start=290"
+          title="The proof of spontaneous emergence (Existence) | Evidences Of Tawheed (Oneness Of God) 2"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <!-- SimpleNote-Kanal kurzer Text -->
+      <section class="simplenote-section">
+        <p id="simplenote">
+          Willkommen in unserem SimpleNote-Kanal. Bleibe auf dem Laufenden und
+          erfahre mehr!
+        </p>
+        <a
+          href="https://app.simplenote.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="assets/angry birds_yellow bird_angry birds_yellow bird.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon"
+          />
+          <img src="./assets/redirect.jpg" alt="" width="30" height="30" />
+        </a>
+      </section>
+
+      <section class="text-section">
+        <p id="zumtranskript">
+          Lass uns eine kurze Abschnitt vom Transkript des Videos auf Deutsch
+          übersetzen!
+        </p>
+        <a
+          href="https://youtu.be/oGeCj61Y1SU?t=327"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/blue bird_angry birds_blue bird_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <section class="text-section">
+        <p id="kahoot">Kahoot Zeit!</p>
+        <a
+          href="https://create.kahoot.it/share/kibir/c2a3e7a3-a2f6-4c44-b5a0-c49886092db6"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/red bird_angry birds_angry birds_red bird.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <!-- Weitere Texte -->
+      <section class="text-section">
+        <p id="zurbuecher">
+          Sag ein Wort und finde es in deinem Telefon, wähl eine Abschnitt und
+          lies!
+        </p>
+        <a
+          href="https://pirlantaoku.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/black bird_black bird_angry birds_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <!-- Google Suche eingebettet -->
+      <section class="search-section">
+        <p id="suchefaehigkeit">Welche Farben bevorzugte unser Prophet aleyhissalatu vesselam, Friede sei mit ihm? Recherchieren Sie!</p>
+        <img
+          src="assets/72182_red bird_angry birds_red bird_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <script
+          async
+          src="https://cse.google.com/cse.js?cx=e118718434c194f57"
+        ></script>
+        <div class="gcse-search"></div>
+      </section>
+
+      <section class="text-section">
+        <img
+          src="assets/white bird_angry birds_white bird_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <p id="gebetuebung">Namaz Übung! Lies laut vor!</p>
+      </section>
+
+      <section class="text-section">
+        <img
+          src="assets/black bird_black bird_angry birds_angry birds.png"
+          alt="Angry Bird Icon"
+          class="angrybird-icon"
+        />
+        <p id="gebetauswendiglernen">
+          Zeit, ein Gebet auswendig zu lernen! Zusammen und 7 Mal in der Reihe
+          laut vorlesen!
+        </p>
+        <details class="dua-ezber noto-naskh-arabic-dua" dir="ltr">
+          <summary dir="rtl">رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَيْتَنَا</summary>
+          (Ve o gerçek akıl ve idrak sahipleri, şöyle yalvarırlar): “Rabbimiz, bizi hidayete erdirdikten sonra kalbimizi eğriltme!
+        </details>
+      </section>
+      <section class="text-section">
+        <p id="fazit">
+          Lass uns heute, was wir gelernt haben, was wir gefühlen haben, was wir
+          verstanden haben, was wir gedachten haben, als einen kurzen Text im
+          Blog auf Deutsch oder auf Türkisch schreiben!
+        </p>
+        <a
+          href="https://blogbluehendeakademie.onrender.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="assets/blue bird_angry birds_blue bird_angry birds.png"
+            alt="Angry Bird Icon"
+            class="angrybird-icon" /><img
+            src="./assets/redirect.jpg"
+            alt=""
+            width="30"
+            height="30"
+        /></a>
+      </section>
+
+      <p class="thanks-text">والحمد لله رب العالمين</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
